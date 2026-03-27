@@ -1,0 +1,37 @@
+[
+  {
+    "source": "demo-source-1",
+    "drugData": {
+      "name": "布洛芬",
+      "generic_name": "Ibuprofen",
+      "usage": "成人每次 0.2-0.4g，每日 3-4 次",
+      "description": "解热镇痛药",
+      "side_effects": "胃肠道不适",
+      "precautions": "孕妇、肝功能不全者慎用",
+      "treats": [
+        { "name": "普通感冒", "priority": 9, "dosage": "0.2-0.4g" },
+        { "name": "流行性感冒", "priority": 8 }
+      ],
+      "contraindications": ["普通感冒"],
+      "ingredients": ["对乙酰氨基酚", "辅料A"],
+      "interactions": [
+        { "drug": "对乙酰氨基酚", "type": "相互影响", "severity": 2, "description": "部分情况下需要注意剂量叠加" }
+      ]
+    }
+  },
+  {
+    "source": "demo-source-2",
+    "drugData": {
+      "name": "对乙酰氨基酚",
+      "genericName": "Paracetamol",
+      "usage": "成人每次 0.5g，每日 3-4 次",
+      "description": "解热镇痛",
+      "sideEffects": "偶见皮疹",
+      "precautions": "肝肾功能不全者慎用",
+      "treats": [{ "name": "普通感冒", "priority": 8, "dosage": "0.5g" }],
+      "contraindications": ["流行性感冒"],
+      "ingredients": ["辅料B"]
+    }
+  }
+]
+
